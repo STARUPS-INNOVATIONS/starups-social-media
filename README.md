@@ -33,5 +33,15 @@ Official public social media posters and visual assets for **STARUPS** (`https:/
 | `series-2/08-ai-era-engineering-paradox.jpg` | 1080 x 1350 (4:5) | The AI-Era Engineering Paradox |
 | `series-2/09-why-code-alone-never-built.jpg` | 1024 x 1024 (1:1) | Why Code Alone Never Built a Great Company |
 
+## Series 3 — Student-Magnet Cheat Sheets & Growth Wave
+
+| File | Dimensions | Focus |
+| --- | --- | --- |
+| `series-3/01-college-email-580k-perks.jpg` | 1080 x 1350 (4:5) | College Email = ₹5,80,000+ Free Student Perks (27 Suites) |
+| `series-3/02-24-student-side-hustles.jpg` | 1344 x 756 (16:9) | 24 Verified Student Side Hustles (₹5k–₹1L+/mo) |
+| `series-3/03-placement-cgpa-cutoffs-dsa-stack.jpg` | 1080 x 1350 (4:5) | Real Company CGPA Cutoffs & Zero-Rupee DSA Stack |
+| `series-3/04-4-college-myths-vs-reality.jpg` | 1024 x 1024 (1:1) | 4 College Myths Costing You ₹20+ LPA Offers |
+| `series-3/05-pan-india-50-campuses-story.jpg` | 1080 x 1350 (4:5) | 50+ Campuses & Hostels — Pan-India Founder Story & 14 Chapters |
+
 Website: https://starups.in/  
 Contact: support@starups.in
