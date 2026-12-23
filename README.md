@@ -19,5 +19,19 @@ Official public social media posters and visual assets for **STARUPS** (`https:/
 | `posters/02-engineering-reality-vs-starups.jpg` | 1344 x 756 | Reality of Engineering Education vs. STARUPS Ecosystem Shift |
 | `posters/03-we-built-the-stage-mission.jpg` | 1024 x 1024 | Our Mission — We Built the Stage. Now Prove Yourself. |
 
+## Series 2 — Ecosystem Value, Student Story & Research Briefs
+
+| File | Dimensions | Focus |
+| --- | --- | --- |
+| `series-2/01-student-opportunity-index.jpg` | 1080 x 1350 (4:5) | ₹125+ Crore Student Opportunity Index |
+| `series-2/02-4-stage-proof-of-work-pathway.jpg` | 1344 x 756 (16:9) | The 4-Stage Proof of Work Pathway |
+| `series-2/03-our-vision-communities.jpg` | 1080 x 1350 (4:5) | Our Vision — Isolated Students Struggle. Communities Attract Opportunities. |
+| `series-2/04-career-placements-gate-hub.jpg` | 1080 x 1350 (4:5) | Career Compass, Placements & GATE Hub |
+| `series-2/05-degree-reset-39-percent-shift.jpg` | 1344 x 756 (16:9) | The Degree Reset & 39% Skill Disruption |
+| `series-2/06-hostel-room-to-national-stage.jpg` | 1080 x 1350 (4:5) | From Alone in a Hostel Room to Building for India |
+| `series-2/07-63-ai-dev-research-stack.jpg` | 1024 x 1024 (1:1) | 63 AI, Dev & Research Stack for Students |
+| `series-2/08-ai-era-engineering-paradox.jpg` | 1080 x 1350 (4:5) | The AI-Era Engineering Paradox |
+| `series-2/09-why-code-alone-never-built.jpg` | 1024 x 1024 (1:1) | Why Code Alone Never Built a Great Company |
+
 Website: https://starups.in/  
 Contact: support@starups.in
