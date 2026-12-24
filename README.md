@@ -43,11 +43,11 @@ Official public social media posters and visual assets for **STARUPS** (`https:/
 | `series-3/04-4-college-myths-vs-reality.jpg` | 1024 x 1024 (1:1) | 4 College Myths Costing You ₹20+ LPA Offers |
 | `series-3/05-pan-india-50-campuses-story.jpg` | 1080 x 1350 (4:5) | 50+ Campuses & Hostels — Pan-India Founder Story & 14 Chapters |
 
-## Videos — Reels & YouTube Shorts
+## Videos & Reels (`9:16` Vertical HD)
 
-| File | Dimensions & Duration | Focus |
+| File | Specs | Focus |
 | --- | --- | --- |
-| `videos/01-gathering-ambitious-students-reel.mp4` | 1080 x 1920 (9:16), 20.0s | Gathering India's Most Ambitious Students — Work Together, Claim Your Identity |
+| `videos/starups-ambitious-students-reel-9x16.mp4` | 1080 x 1920 (20.0s, 30fps, H.264/AAC) | Gathering India's Most Ambitious Students — 14 Chapters & Proof of Work |
 
 Website: https://starups.in/  
 Contact: support@starups.in
