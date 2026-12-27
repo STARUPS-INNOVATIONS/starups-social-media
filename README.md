@@ -43,6 +43,15 @@ Official public social media posters and visual assets for **STARUPS** (`https:/
 | `series-3/04-4-college-myths-vs-reality.jpg` | 1024 x 1024 (1:1) | 4 College Myths Costing You ₹20+ LPA Offers |
 | `series-3/05-pan-india-50-campuses-story.jpg` | 1080 x 1350 (4:5) | 50+ Campuses & Hostels — Pan-India Founder Story & 14 Chapters |
 
+## Series 4 — GATE Hub, 14 Chapters & 2027 New Year Reset
+
+| File | Dimensions | Focus |
+| --- | --- | --- |
+| `series-4/01-gate-prep-free-roadmap.jpg` | 1080 x 1350 (4:5) | Crack GATE With Zero-Rupee Prep (22 Free Curated Resources) |
+| `series-4/02-14-chapters-find-your-crew.jpg` | 1024 x 1024 (1:1) | Find Your Crew Across 14 National Chapters (7 Tech · 4 Creative · 3 Startup/Research) |
+| `series-4/03-2027-semester-reset-checklist.jpg` | 1344 x 756 (16:9) | Change Your Career With STARUPS in 2027 — 4-Step Proof of Work Reset |
+| `series-4/04-change-your-career-2027.jpg` | 1080 x 1350 (4:5) | New Year 2027 Manifesto — Change Your Career With STARUPS This Year |
+
 ## Videos & Reels (`9:16` Vertical HD)
 
 | File | Specs | Focus |
