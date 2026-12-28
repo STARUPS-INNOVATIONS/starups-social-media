@@ -57,6 +57,7 @@ Official public social media posters and visual assets for **STARUPS** (`https:/
 | File | Specs | Focus |
 | --- | --- | --- |
 | `videos/starups-ambitious-students-reel-9x16.mp4` | 1080 x 1920 (20.0s, 30fps, H.264/AAC) | Gathering India's Most Ambitious Students — 14 Chapters & Proof of Work |
+| `videos/02-change-your-career-2027-reel-9x16.mp4` | 1080 x 1920 (47.95s, 30fps, H.264/AAC yuv420p) | New Year 2027 Reel w/ Neural Voiceover (`en-IN-PrabhatNeural`) & Synced Karaoke Captions — Change Your Career With STARUPS |
 
 Website: https://starups.in/  
 Contact: support@starups.in
